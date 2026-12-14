@@ -89,6 +89,7 @@ Earlier chapters include creative direction, UX consulting, digital product work
 
 ## Talks & Writing
 
+- [Keeping Claude under control with Spec-Driven Development](https://lnkd.in/ej4SWzwx)
 - [There's no excuse anymore for your product not to be accessible](https://lnkd.in/eTAAFXXV)
 - [Please make me think, a little. LaProductConf 2024](https://youtu.be/-X1gULpe9Ts?si=WoKvJs1xbrojhXG9)
 - [Interfaz cero: El futuro de la interacción. LaProductConf 2025](https://youtu.be/Q2Kxqw2eS1s?si=BY3WjdPoDvYr56kn).
